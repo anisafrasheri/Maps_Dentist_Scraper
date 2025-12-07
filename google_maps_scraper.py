@@ -160,7 +160,9 @@ def scrape_google_maps():
 
     for _ in range(40):
         driver.execute_script("arguments[0].scrollTop += 1200;", results_panel)
-        time.sleep(1)
+        time.sleep(2)
+
+    time.sleep(3)  # give extra time for remaining clinics to load
 
     clinics = []
 
